@@ -1,0 +1,153 @@
+/* --- පිටුවේ මාතෘකාව සහ Filters වලට Styles --- */
+.page-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.filters {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.filters input, .filters select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+}
+.dietary-filters {
+    display: flex;
+    gap: 15px;
+}
+
+/* --- Recipes Grid එකට Styles --- */
+.recipes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+.recipe-card {
+    background: var(--white-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.recipe-card:hover {
+    transform: translateY(-5px);
+}
+.recipe-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.recipe-card-content {
+    padding: 20px;
+}
+.recipe-card h3 {
+    margin-top: 0;
+}
+.favorite-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgba(255, 255, 255, 0.8);
+    text-shadow: 0 0 5px rgba(0,0,0,0.5);
+}
+.favorite-btn.favorited {
+    color: #ff4757;
+}
+
+/* =================================================== */
+/* --- Modal (Pop-up) එකට අදාළ සියලුම Styles මෙතන --- */
+/* =================================================== */
+
+/* Modal එකේ Background Overlay එක */
+.modal {
+    display: none; /* මුලින් හංගලා තියෙන්නේ */
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    opacity: 0; /* Animation එකට මුලින් පේන්නේ නැති විදිහට */
+    transition: opacity 0.3s ease; /* සෙමින් fade-in/out වෙන්න */
+    /* Flexbox වලින් pop-up එක මැදට ගන්න */
+    align-items: center;
+    justify-content: center;
+}
+
+/* JS වලින් මේ class එක එකතු කළාම modal එක පේනවා */
+.modal.show {
+    display: flex;
+    opacity: 1; /* සම්පූර්ණයෙන් පේනවා */
+}
+
+/* Modal එකේ content එක තියෙන සුදු කොටුව */
+.modal-content {
+    background-color: #fefefe;
+    padding: 30px;
+    border-radius: var(--border-radius);
+    width: 90%;
+    max-width: 750px;
+    position: relative;
+    max-height: 85vh; /* උස සීමා කරනවා */
+    overflow-y: auto; /* Scroll bar එකක් දෙනවා */
+    transform: scale(0.9); /* Animation එකට මුලින් ටිකක් පොඩියට */
+    transition: transform 0.3s ease; /* සෙමින් ලොකු වෙන්න */
+}
+
+.modal.show .modal-content {
+    transform: scale(1); /* සාමාන්‍ය ප්‍රමාණයට එනවා */
+}
+
+.close-button {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+/* Modal එක ඇතුළේ තියෙන Images සහ Steps වලට Styles */
+.modal-hero-image {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    margin-bottom: 20px;
+}
+
+.steps-container .step {
+    display: flex;
+    align-items: flex-start; /* items උඩින් align කරනවා */
+    gap: 20px;
+    border-bottom: 1px solid #eee;
+    padding: 20px 0;
+}
+.steps-container .step:last-child {
+    border-bottom: none;
+}
+.step-text {
+    flex: 1; /* ඉඩෙන් වැඩි කොටසක් text එකට */
+}
+.step-image img {
+    width: 180px; /* පළල 180px කට සීමා කරනවා */
+    height: 120px; /* උස 120px කට සීමා කරනවා */
+    object-fit: cover; /* Image එක කොටුවට ගැලපෙන්න crop කරනවා */
+    border-radius: var(--border-radius); /* කොන් ටික වටකුරු කරනවා */
+}

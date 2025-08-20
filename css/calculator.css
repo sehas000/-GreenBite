@@ -1,0 +1,95 @@
+/* --- Page Header --- */
+.page-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* --- Calculator Layout --- */
+.calculator-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* columns දෙකක් හදනවා */
+    gap: 40px;
+    align-items: center;
+    background: var(--white-color);
+    padding: 40px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.calculator-image-container img {
+    width: 100%;
+    border-radius: var(--border-radius);
+}
+
+/* --- Form Styles --- */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Form එක ඇතුළෙත් columns දෙකක් */
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+.form-group.full-width {
+    grid-column: 1 / -1; /* Form එකේ සම්පූර්ණ පළල ගන්න */
+}
+.calorie-form label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+.calorie-form input,
+.calorie-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius);
+    font-size: 16px;
+    font-family: var(--font-family);
+}
+.calorie-form button {
+    width: 100%;
+}
+
+/* --- Results Section --- */
+.results-section {
+    padding: 60px 0;
+}
+.hidden {
+    display: none;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.results-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+.result-box {
+    background: var(--white-color);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    text-align: center;
+}
+.result-box.full-width-result {
+    grid-column: 1 / -1;
+}
+.result-value {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin: 10px 0;
+}
+.result-box img {
+    max-width: 100%;
+    margin-top: 15px;
+}
+.macros-details {
+    margin-top: 20px;
+    font-size: 18px;
+}

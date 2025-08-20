@@ -1,0 +1,104 @@
+/* --- Google Fonts Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* --- CSS Variables (වෙබ් අඩවිය පුරාම පාවිච්චි කරන පාට සහ අකුරු) --- */
+:root {
+    --primary-color: #6A5ACD; /* අලුත් design එකේ ප්‍රධාන දම් පාට */
+    --secondary-color: #5A4FC1; /* Button hover එකට තද දම් පාට */
+    --text-color: #343a40;      /* සාමාන්‍ය text වලට තද අළු පාට */
+    --background-color: #f8f9fa;/* පිටුවේ පසුබිමට ලා අළු පාට */
+    --white-color: #FFFFFF;     /* සුදු පාට */
+    --font-family: 'Poppins', sans-serif; /* වෙබ් අඩවියේ ප්‍රධාන font එක */
+    --border-radius: 8px;       /* කොටු වල කොන් වටකුරු කිරීමට */
+    --box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07); /* ලස්සන shadow එකක් */
+}
+
+/* --- General Body Styles --- */
+body {
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+/* --- Reusable Container (පිටුවේ content එක මැදට ගන්න) --- */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Reusable Button Style --- */
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 12px 28px;
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--secondary-color);
+}
+
+/* --- හැම පිටුවකටම පොදු Header & Footer --- */
+header {
+    background: var(--white-color);
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* අනිත් දේවල් වලට උඩින් තියන්න */
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    color: var(--text-color);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: var(--primary-color);
+}
+
+footer {
+    background-color: var(--white-color);
+    color: #6c757d;
+    padding: 50px 0;
+    margin-top: 60px;
+    text-align: center;
+    border-top: 1px solid #eee;
+}

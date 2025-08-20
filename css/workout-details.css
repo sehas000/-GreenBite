@@ -1,0 +1,7 @@
+.details-content { margin-top: 40px; background: var(--white-color); padding: 40px; border-radius: var(--border-radius); }
+.details-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.details-image img { width: 100%; border-radius: var(--border-radius); }
+.details-info h1 { font-size: 36px; color: var(--primary-color); }
+.details-info h3 { border-bottom: 2px solid #eee; padding-bottom: 10px; margin-top: 30px; }
+.details-info ul, .details-info ol { padding-left: 20px; line-height: 1.8; }
+.back-link { margin-top: 40px; }

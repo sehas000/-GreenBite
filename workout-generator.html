@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Workout Generator - GreenBite</title>
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/workout.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">🌿 GreenBite</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="calculator.html">Nutrition</a></li>
+                    <li><a href="workout-generator.html">Workouts</a></li>
+                    <li><a href="mindfulness.html">Mindfulness</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="favorites.html">Favorites</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <div class="page-header">
+            <h1>Your Personalized Workout Generator</h1>
+            <p>Craft your ideal fitness routine by selecting your target body parts and available equipment.</p>
+        </div>
+        <form id="workout-form">
+            <div class="filter-group">
+                <h3>Target Body Parts</h3>
+                <div class="checkbox-grid">
+                    <label><input type="checkbox" name="bodyPart" value="Full Body"> Full Body</label>
+                    <label><input type="checkbox" name="bodyPart" value="Arms"> Arms</label>
+                    <label><input type="checkbox" name="bodyPart" value="Legs"> Legs</label>
+                    <label><input type="checkbox" name="bodyPart" value="Core"> Core</label>
+                </div>
+            </div>
+            <div class="filter-group">
+                <h3>Available Equipment</h3>
+                <div class="checkbox-grid">
+                    <label><input type="checkbox" name="equipment" value="none"> Bodyweight</label>
+                </div>
+            </div>
+            <div class="form-actions">
+                <button type="submit" class="btn">Generate Workout</button>
+            </div>
+        </form>
+        <section id="workout-plan" class="workout-plan">
+            <h2>Sample Workout Plan</h2>
+            <div id="workout-list" class="workout-list">
+                <p class="placeholder-text">Your personalized workout plan will appear here.</p>
+            </div>
+            <div class="form-actions">
+                 <a href="workout-history.html" id="history-link-btn" class="btn">View Workout History</a>
+                 <button id="save-workout-btn" class="btn hidden">Save Workout</button>
+            </div>
+        </section>
+    </main>
+    <footer><div class="container"><p>&copy; 2025 GreenBite.</p></div></footer>
+    <script src="js/workout-generator.js"></script>
+</body>
+</html>

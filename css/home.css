@@ -1,0 +1,79 @@
+/* --- Hero Section Styles --- */
+.hero {
+    background: var(--white-color);
+    padding: 60px 0;
+}
+.hero-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.hero-text {
+    flex: 1; /* Take up available space */
+}
+.hero-text h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.hero-image {
+    flex: 1;
+}
+.hero-image img {
+    width: 100%;
+    border-radius: var(--border-radius);
+}
+
+/* --- General Section Styles --- */
+.section-light {
+    background-color: var(--white-color);
+    padding: 60px 0;
+}
+.text-center {
+    text-align: center;
+}
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+}
+
+/* --- Health Tip Styles --- */
+.daily-tip {
+    font-size: 20px;
+    font-style: italic;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* --- Features Grid (Recipes, Workouts) --- */
+.features-grid {
+    display: grid;
+    /* 3 columns, each taking up equal space */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px; /* Space between cards */
+}
+.feature-card {
+    background: var(--white-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    overflow: hidden; /* Ensure image corners are rounded */
+    text-align: center;
+}
+.feature-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /* Crop image nicely */
+}
+.feature-card h3 {
+    margin: 20px;
+}
+.feature-card p {
+    padding: 0 20px 20px;
+    color: #6c757d;
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - GreenBite</title>
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">🌿 GreenBite</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="calculator.html">Nutrition</a></li>
+                    <li><a href="workout-generator.html">Workouts</a></li>
+                    <li><a href="mindfulness.html">Mindfulness</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="favorites.html">Favorites</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>Get In Touch</h1>
+            <p>Have questions or feedback? We'd love to hear from you.</p>
+        </div>
+
+        <section class="contact-main">
+            <div class="contact-form-wrapper">
+                <h3>Send us a message</h3>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+                <p id="form-feedback"></p>
+            </div>
+            <div class="location-wrapper">
+                <h3>Our Headquarters</h3>
+                <p>123 GreenBite Lane, Wellness City, Healthy State 90210</p>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019559981534!2d144.95373531590425!3d-37.81720974208447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4c2b349649%3A0xb6899234e561db11!2sFederation%20Square!5e0!3m2!1sen!2sau!4v1617185202447!5m2!1sen!2sau" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+           <section class="faq-section">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">What kind of recipes does GreenBite offer?</button>
+                    <div class="faq-answer">
+                        <p>GreenBite offers a wide range of healthy recipes, including breakfast, salads, main courses, and smoothies, focusing on whole foods and balanced nutrition.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is the Calorie & Nutrition Calculator accurate?</button>
+                    <div class="faq-answer">
+                        <p>Our calculator uses well-established formulas to provide an estimate of your daily needs. It's a great starting point, but for specific dietary advice, please consult a healthcare professional.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How are workout plans generated?</button>
+                    <div class="faq-answer">
+                        <p>Our workout generator creates a random plan based on your selected body part focus and available equipment. Each plan is designed to provide a balanced workout session.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+    </main>
+    <footer><div class="container"><p>&copy; 2025 GreenBite.</p></div></footer>
+    <script src="js/contact.js"></script>
+</body>
+</html>
